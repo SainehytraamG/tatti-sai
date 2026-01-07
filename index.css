@@ -1,0 +1,25 @@
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url("gojo.png") no-repeat center/cover;
+    font-family: Arial;
+}
+
+.box {
+    background: rgba(255,255,255,0.9);
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+a {
+    display: block;
+    margin: 15px;
+    padding: 12px;
+    background: #2980b9;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}

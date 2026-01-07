@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Doctor Dashboard</title>
+
+<style>
+/* 🔥 REMOVE WHITE GAP COMPLETELY */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* Full background */
+body {
+    font-family: Arial, sans-serif;
+    background: url("samantha.jpg") no-repeat center center fixed;
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Dashboard Card */
+.dash {
+    width: 360px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+/* Title */
+.dash h1 {
+    margin-bottom: 10px;
+}
+
+/* Buttons */
+.dash button {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* Action buttons */
+.btn {
+    background: #3498db;
+    color: white;
+}
+
+/* Logout */
+.logout {
+    background: #e74c3c;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="dash">
+    <h1>👨‍⚕️ Doctor Dashboard</h1>
+    <p>Welcome Doctor</p>
+
+    <button class="btn">View Patients</button>
+    <button class="btn">Check Appointments</button>
+    <button class="btn">Prescribe Medicines</button>
+
+    <button class="logout" onclick="logout()">Logout</button>
+</div>
+
+<script>
+function logout() {
+    window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

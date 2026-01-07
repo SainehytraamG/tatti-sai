@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Patient Dashboard</title>
+
+<style>
+/* 🔥 REMOVE ALL GAPS */
+html, body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* Full screen background */
+body {
+    font-family: Arial, sans-serif;
+    background: url("samantha.jpg") no-repeat center center fixed;
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Dashboard Card */
+.dashboard {
+    width: 360px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+/* Heading */
+.dashboard h1 {
+    margin-bottom: 10px;
+}
+
+/* Menu buttons */
+.dashboard button {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    background: #3498db;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* Logout button */
+.logout {
+    background: #e74c3c;
+}
+</style>
+</head>
+
+<body>
+
+<div class="dashboard">
+    <h1>🧑‍🦱 Patient Dashboard</h1>
+    <p>Welcome Patient</p>
+
+    <button>Book Appointment</button>
+    <button>View Prescriptions</button>
+    <button>Medical History</button>
+
+    <button class="logout" onclick="logout()">Logout</button>
+</div>
+
+<script>
+function logout() {
+    window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

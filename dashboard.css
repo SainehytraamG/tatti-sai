@@ -1,0 +1,36 @@
+body {
+    font-family: Arial;
+    background: url("samantha.jpg") no-repeat center/cover;
+}
+
+.dash {
+    width: 350px;
+    margin: 120px auto;
+    padding: 30px;
+    background: rgba(255,255,255,0.9);
+    border-radius: 12px;
+    text-align: center;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #3498db;
+    color: white;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px;
+    width: 100%;
+    background: #e74c3c;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
